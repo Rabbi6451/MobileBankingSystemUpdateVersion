@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "282080382234",
+    "project_id": "banking-system-c05ef",
+    "storage_bucket": "banking-system-c05ef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:282080382234:android:8ff5a2840a8253d5a7b0a3",
+        "android_client_info": {
+          "package_name": "com.example.secondproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlC0eTs-Lt9rJhiXJ2Qy8OmyzFGqnF2IM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
